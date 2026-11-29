@@ -10,18 +10,20 @@ Here's what I do from time to time:
 
 <table>
   <tr>
-    <td valign="top" width="245">
+    <td valign="top" width="25%">
+        <br />
       <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="./profile/trophy.svg" width="235" alt="GitHub profile trophies" />
+        <img src="./profile/trophy.svg" width="100%" alt="GitHub profile trophies" />
       </a>
     </td>
-    <td valign="top" width="477">
+    <td valign="top">
+      <br />
       <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="./profile/stats.svg" width="467" alt="Xyndra's GitHub stats" />
+        <img src="./profile/stats.svg" alt="Xyndra's GitHub stats" />
       </a>
       <br />
       <a href="https://github.com/StefVuck/Github-Language-Stats">
-        <img src="./profile/bar_by_repos.png" width="467" alt="Languages by repository count" />
+        <img src="./profile/bar_by_repos.png" width="100%" alt="Languages by repository count" />
       </a>
     </td>
   </tr>
