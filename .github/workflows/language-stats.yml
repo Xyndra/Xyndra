@@ -1,0 +1,24 @@
+name: Update Language Statistics
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate repo count bar chart
+        uses: StefVuck/Github-Language-Stats@v1.2.0
+        with:
+          github_token: ${{ secrets.README_STATS }}
+          visualization_types: "bar"
+          output_path: "profile"
+          exclude_languages: "HTML,CSS"
+          dark_mode: "false"
