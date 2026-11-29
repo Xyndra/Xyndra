@@ -1,8 +1,8 @@
 
     <svg
-      width="860"
-      height="235"
-      viewBox="0 0 860 235"
+      width="235"
+      height="610"
+      viewBox="0 0 235 610"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
@@ -52,7 +52,7 @@
   
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#e5c07b">MultiLanguage</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#e06c75">Rainbow Lang User</text>
-          <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#e06c75">30pt</text>
+          <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#e06c75">34pt</text>
           
     <style>
     @keyframes MultiLanguageRankAnimation {
@@ -168,8 +168,8 @@
         </svg>
         
         <svg
-          x="250"
-          y="0"
+          x="0"
+          y="125"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -287,8 +287,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="375"
-          y="0"
+          x="125"
+          y="125"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -406,8 +406,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="500"
-          y="0"
+          x="0"
+          y="250"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -480,7 +480,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#e5c07b">Commits</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#e06c75">Hyper Committer</text>
-          <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#e06c75">334pt</text>
+          <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#e06c75">360pt</text>
           
     <style>
     @keyframes CommitsRankAnimation {
@@ -488,7 +488,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 35.73px;
+        width: 42.67px;
       }
     }
     #Commits-rank-progress{
@@ -516,8 +516,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="625"
-          y="0"
+          x="125"
+          y="250"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -626,8 +626,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="750"
-          y="0"
+          x="0"
+          y="375"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -727,8 +727,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="0"
-          y="125"
+          x="125"
+          y="375"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -807,8 +807,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="125"
-          y="125"
+          x="0"
+          y="500"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -887,8 +887,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="250"
-          y="125"
+          x="125"
+          y="500"
           width="110"
           height="110"
           viewBox="0 0 110 110"
